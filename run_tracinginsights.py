@@ -1,15 +1,4 @@
-"""
-run_tracinginsights.py - run the clipping detector on real 2026 Monza
-qualifying laps, using the public TracingInsights telemetry files
-(github.com/TracingInsights/2026, built from the F1 live-timing feed via FastF1).
 
-Inputs (pulled with fetch_tracinginsights.py):
-    data/monza_q.txt        each driver's fastest valid lap (car-data samples only)
-    data/monza_q_tails.txt  last 16 s of the previous lap, so the main straight
-                            is seen whole across the start/finish line
-Row format: dt_ms, speed_kmh, throttle_pct, brake_0_1, distance_to_car_ahead_m
-Outputs: figures/*.png and figures/monza_*.csv
-"""
 from pathlib import Path
 
 import matplotlib
