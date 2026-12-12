@@ -1,18 +1,4 @@
-"""
-fetch_tracinginsights.py - download each driver's fastest valid lap (plus the
-last 16 s of the lap before it) from the public TracingInsights 2026 telemetry
-repo, in the compact text format that run_tracinginsights.py reads.
-
-Usage:
-    python fetch_tracinginsights.py                       # Monza qualifying, 8 drivers
-    python fetch_tracinginsights.py "Chinese Grand Prix" Qualifying PIA NOR RUS VER
-
-Writes data/<slug>_q.txt and data/<slug>_q_tails.txt (Monza -> data/monza_q*.txt).
-To check it against the data in this repo, run it and then `git diff data/`.
-
-Data: github.com/TracingInsights/2026 (Apache-2.0), built from the F1 live-timing
-feed via FastF1. Only car-data samples are kept (rows whose speed and RPM are
-whole numbers); the merged position samples in between are interpolated.
+ merged position samples in between are interpolated.
 """
 import json
 import math
