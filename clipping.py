@@ -1,13 +1,4 @@
-"""
-clipping.py - implied-power clipping detector for 2026 F1 telemetry.
 
-Pipeline (one driver, one lap):
-    find_straights -> resample_and_differentiate -> fit_power_and_drag
-    -> implied_power_kw -> expected_power_kw -> detect_event -> classify_event
-
-All physics is SI inside the functions; inputs/outputs that people read
-(speed, power) are in km/h and kW.
-"""
 import numpy as np
 import pandas as pd
 from scipy.signal import savgol_filter
