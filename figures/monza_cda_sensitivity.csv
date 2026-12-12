@@ -1,0 +1,41 @@
+name,driver,0.9,1.0,1.1
+Ascari to Parabolica,ALB,clip,clip,partial fade
+Ascari to Parabolica,ANT,clip,clip,partial fade
+Ascari to Parabolica,GAS,clip,partial fade,partial fade
+Ascari to Parabolica,LEC,clip,clip,partial fade
+Ascari to Parabolica,NOR,clip,clip,partial fade
+Ascari to Parabolica,PIA,clip,clip,clip
+Ascari to Parabolica,RUS,clip,partial fade,taper only
+Ascari to Parabolica,VER,clip,clip,partial fade
+Curva Grande to Roggia,ALB,super clip,clip,clip
+Curva Grande to Roggia,ANT,clip,clip,clip
+Curva Grande to Roggia,GAS,super clip,super clip,clip
+Curva Grande to Roggia,LEC,clip,clip,partial fade
+Curva Grande to Roggia,NOR,clip,clip,partial fade
+Curva Grande to Roggia,PIA,super clip,clip,clip
+Curva Grande to Roggia,RUS,clip,clip,partial fade
+Curva Grande to Roggia,VER,clip,clip,partial fade
+Lesmo 2 to Ascari,ALB,clip,clip,partial fade
+Lesmo 2 to Ascari,ANT,clip,clip,partial fade
+Lesmo 2 to Ascari,GAS,clip,clip,partial fade
+Lesmo 2 to Ascari,LEC,clip,clip,clip
+Lesmo 2 to Ascari,NOR,clip,clip,taper only
+Lesmo 2 to Ascari,PIA,super clip,clip,clip
+Lesmo 2 to Ascari,RUS,clip,clip,taper only
+Lesmo 2 to Ascari,VER,clip,clip,clip
+Main straight,ALB,clip,clip,taper only
+Main straight,ANT,clip,clip,taper only
+Main straight,GAS,clip,taper only,taper only
+Main straight,LEC,clip,clip,taper only
+Main straight,NOR,clip,clip,taper only
+Main straight,PIA,clip,clip,partial fade
+Main straight,RUS,clip,taper only,taper only
+Main straight,VER,clip,clip,taper only
+Parabolica to line,ALB,no deployment,no deployment,clip
+Parabolica to line,ANT,no deployment,no deployment,no deployment
+Parabolica to line,GAS,no deployment,no deployment,no deployment
+Parabolica to line,LEC,no deployment,no deployment,no deployment
+Parabolica to line,NOR,no deployment,no deployment,clip
+Parabolica to line,PIA,no deployment,no deployment,no deployment
+Parabolica to line,RUS,no deployment,no deployment,no deployment
+Parabolica to line,VER,no deployment,no deployment,clip

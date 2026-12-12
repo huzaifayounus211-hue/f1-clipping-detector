@@ -1,0 +1,41 @@
+driver,name,start_m,end_m,vmax_kmh,v_end_kmh,label,p_peak_kw,p_end_kw,harvest_end_kw,fade_dist_m,fade_kmh,sc_dist_m,sc_time_s,min_gap_ahead_m,tow,cda_m2
+PIA,Main straight,-539.4,723.5,331.1,324.4,clip,684.3,396.9,0.0,428.2,330.5,,0.0,124.0,False,1.0
+PIA,Curva Grande to Roggia,1025.9,1915.3,306.2,306.2,clip,664.1,362.3,18.7,1154.5,246.4,1660.8,0.8,127.0,False,1.0
+PIA,Lesmo 2 to Ascari,2933.1,3731.5,328.2,320.9,clip,669.3,363.7,17.1,3506.2,327.8,,0.0,168.0,False,1.0
+PIA,Ascari to Parabolica,4030.3,4893.1,318.1,317.2,clip,574.3,389.1,0.0,4367.6,303.0,,0.0,175.0,False,1.0
+PIA,Parabolica to line,5203.1,5663.4,280.7,280.7,no deployment,400.4,378.7,1.3,5265.5,232.5,5420.1,1.0,165.0,False,1.0
+NOR,Main straight,-529.8,674.0,333.9,327.4,clip,698.7,398.5,0.0,490.8,332.2,,0.0,193.0,False,1.0
+NOR,Curva Grande to Roggia,1017.9,1883.7,308.5,308.5,clip,639.8,411.9,0.0,1199.1,264.8,1629.6,1.0,194.0,False,1.0
+NOR,Lesmo 2 to Ascari,2889.2,3692.6,329.1,325.8,clip,681.1,403.0,0.0,3510.8,328.5,,0.0,232.0,False,1.0
+NOR,Ascari to Parabolica,4009.4,4924.7,317.0,317.0,clip,561.1,414.6,0.0,4240.1,281.4,,0.0,212.0,False,1.0
+NOR,Parabolica to line,5220.0,5690.5,285.7,285.7,no deployment,428.1,391.5,0.0,,,,0.0,221.0,False,1.0
+RUS,Main straight,-549.8,645.6,342.5,338.7,taper only,720.7,452.1,0.0,,,,0.0,28.0,True,1.0
+RUS,Curva Grande to Roggia,1003.8,1917.5,308.2,308.2,clip,653.5,411.8,0.0,1211.0,268.4,1621.7,1.2,75.0,True,1.0
+RUS,Lesmo 2 to Ascari,2882.8,3728.0,330.2,326.8,clip,664.6,409.5,0.0,3545.6,329.3,,0.0,68.0,True,1.0
+RUS,Ascari to Parabolica,4019.5,4933.0,326.3,326.2,partial fade,629.5,441.1,0.0,4594.8,323.1,,0.0,70.0,True,1.0
+RUS,Parabolica to line,5196.8,5672.5,281.1,281.1,no deployment,397.2,391.9,0.0,5595.3,274.2,,0.0,63.0,True,1.0
+ANT,Main straight,-610.4,683.8,339.0,331.0,clip,708.7,392.7,0.0,545.0,336.1,,0.0,7.0,True,1.0
+ANT,Curva Grande to Roggia,1009.0,1901.0,302.5,302.5,clip,611.1,382.5,0.0,1086.2,216.4,1589.1,1.5,265.0,False,1.0
+ANT,Lesmo 2 to Ascari,2889.0,3746.7,320.5,319.0,clip,652.8,392.3,0.0,3094.6,283.7,,0.0,362.0,False,1.0
+ANT,Ascari to Parabolica,4024.8,4935.5,321.2,319.6,clip,615.8,394.7,0.0,4579.1,320.5,,0.0,369.0,False,1.0
+ANT,Parabolica to line,5235.6,5699.0,279.1,279.1,no deployment,385.2,366.2,14.6,5350.0,247.3,5420.1,1.5,407.0,False,1.0
+GAS,Main straight,-582.0,671.8,341.2,335.9,taper only,720.9,435.2,0.0,,,,0.0,13.0,True,1.0
+GAS,Curva Grande to Roggia,1002.6,1714.2,305.2,303.1,super clip,668.4,326.7,56.1,1217.1,273.0,1629.8,1.0,7.0,True,1.0
+GAS,Lesmo 2 to Ascari,2990.9,3831.9,330.5,325.8,clip,664.7,390.8,0.0,3649.6,329.6,,0.0,194.0,False,1.0
+GAS,Ascari to Parabolica,4119.7,5009.6,319.0,319.0,partial fade,555.0,437.6,0.0,4386.4,285.4,,0.0,233.0,False,1.0
+GAS,Parabolica to line,5350.0,5783.6,282.3,282.3,no deployment,392.5,381.5,0.0,5686.9,274.1,,0.0,254.0,False,1.0
+ALB,Main straight,-585.3,694.2,336.3,329.4,clip,701.9,415.1,0.0,556.5,331.8,,0.0,2.0,True,1.0
+ALB,Curva Grande to Roggia,1010.6,1761.2,303.6,303.3,clip,628.4,343.4,38.5,1188.5,261.5,1614.3,1.0,166.0,False,1.0
+ALB,Lesmo 2 to Ascari,3130.6,3931.2,322.8,321.9,clip,623.0,404.0,0.0,3385.1,289.2,,0.0,19.0,True,1.0
+ALB,Ascari to Parabolica,4285.8,5163.2,313.2,313.2,clip,522.2,417.3,0.0,4550.3,283.4,,0.0,2.0,True,1.0
+ALB,Parabolica to line,5485.2,5950.4,284.3,284.3,no deployment,406.0,393.1,0.0,,,,0.0,1.0,True,1.0
+LEC,Main straight,-582.7,663.4,335.8,330.3,clip,714.2,411.8,0.0,502.1,333.7,,0.0,206.0,False,1.0
+LEC,Curva Grande to Roggia,1012.0,1916.4,300.8,300.8,clip,625.7,399.2,0.0,1170.7,254.5,1526.6,2.2,256.0,False,1.0
+LEC,Lesmo 2 to Ascari,2887.8,3751.7,317.7,316.1,clip,629.1,378.0,2.1,3124.7,285.4,,0.0,364.0,False,1.0
+LEC,Ascari to Parabolica,4016.5,4927.6,325.0,322.9,clip,605.2,412.2,0.0,4635.8,325.0,,0.0,360.0,False,1.0
+LEC,Parabolica to line,5216.0,5696.1,282.6,282.6,no deployment,389.9,382.9,0.0,5561.5,270.8,,0.0,388.0,False,1.0
+VER,Main straight,-608.7,631.8,333.6,327.9,clip,673.4,409.6,0.0,425.7,332.1,,0.0,146.0,False,1.0
+VER,Curva Grande to Roggia,999.2,1899.7,304.6,304.6,clip,661.2,409.9,0.0,1070.3,206.9,1567.0,1.8,140.0,False,1.0
+VER,Lesmo 2 to Ascari,2884.2,3733.8,319.1,316.9,clip,636.4,378.7,1.4,3105.9,284.0,,0.0,152.0,False,1.0
+VER,Ascari to Parabolica,4000.3,4900.7,321.1,321.1,clip,617.5,409.3,0.0,4522.2,319.4,,0.0,159.0,False,1.0
+VER,Parabolica to line,5170.6,5685.2,288.3,288.3,no deployment,415.0,399.2,0.0,,,,0.0,149.0,False,1.0

@@ -1,0 +1,9 @@
+driver,team,pu,session,lap,lap_time_s,rho,v_line_start_kmh,v_line_end_kmh,glitch_rows,cda_if_peak_is_full_deployment,line_speed_loss_kmh
+PIA,McLaren,Mercedes,Q3,15,81.966,1.129,304.0,286.0,0,1.09,18.0
+NOR,McLaren,Mercedes,Q2,9,82.067,1.128,304.0,291.0,0,1.04,13.0
+RUS,Mercedes,Mercedes,Q3,16,81.846,1.128,303.0,288.0,0,0.98,15.0
+ANT,Mercedes,Mercedes,Q2,10,81.882,1.129,307.0,284.0,0,1.01,23.0
+GAS,Alpine,Mercedes,Q3,17,81.786,1.128,303.0,288.0,24,0.97,15.0
+ALB,Williams,Mercedes,Q1,2,84.356,1.127,309.0,289.0,35,1.04,20.0
+LEC,Ferrari,Ferrari,Q3,14,82.004,1.129,306.0,287.0,0,0.99,19.0
+VER,Red Bull Racing,Red Bull Ford,Q3,13,82.07,1.128,303.0,292.0,0,1.11,11.0
