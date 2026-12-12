@@ -1,9 +1,4 @@
-"""
-run_session.py - run the clipping detector on real 2026 qualifying laps.
 
-Usage:  python run_session.py
-Needs:  pip install fastf1 numpy scipy pandas matplotlib
-"""
 from pathlib import Path
 
 import fastf1
