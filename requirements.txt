@@ -2,4 +2,4 @@ numpy
 scipy
 pandas
 matplotlib
-fastf1   # only needed for run_session.py
+fastf1   
